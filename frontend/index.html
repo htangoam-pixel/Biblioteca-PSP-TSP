@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+   <html lang="es">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Biblioteca Virtual - PSP/TSP</title>
+       <link rel="stylesheet" href="styles.css">
+   </head>
+   <body>
+       <header>
+           <h1>📚 Sistema de Biblioteca Virtual</h1>
+           <nav>
+               <ul>
+                   <li><a href="#registro">Registrar Libro</a></li>
+                   <li><a href="#catalogo">Catálogo</a></li>
+               </ul>
+           </nav>
+       </header>
+
+       <main class="container">
+           <!-- Formulario de Registro -->
+           <section id="registro" class="card">
+               <h2>Registrar Nuevo Libro</h2>
+               <form id="form-libro">
+                   <div class="form-group">
+                       <label for="titulo">Título del Libro:</label>
+                       <input type="text" id="titulo" required placeholder="Ej. Cien años de soledad">
+                   </div>
+                   <div class="form-group">
+                       <label for="autor">Autor:</label>
+                       <input type="text" id="autor" required placeholder="Ej. Gabriel García Márquez">
+                   </div>
+                   <button type="submit" class="btn">Guardar Libro</button>
+               </form>
+               <div id="mensaje-confirmacion" class="hidden">¡Libro registrado con éxito!</div>
+           </section>
+
+           <!-- Catálogo y Búsqueda -->
+           <section id="catalogo" class="card">
+               <h2>Catálogo de Libros</h2>
+               <div class="search-bar">
+                   <input type="text" id="buscar" placeholder="Buscar libro por título...">
+               </div>
+               <table>
+                   <thead>
+                       <tr>
+                           <th>Título</th>
+                           <th>Autor</th>
+                           <th>Acciones</th>
+                       </tr>
+                   </thead>
+                   <tbody id="lista-libros">
+                       <!-- Se llenará con JavaScript -->
+                   </tbody>
+               </table>
+           </section>
+       </main>
+       <script href="app.js"></script>
+   </body>
+   </html>
